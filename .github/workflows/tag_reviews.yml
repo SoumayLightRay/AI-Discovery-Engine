@@ -1,0 +1,32 @@
+name: Tag reviews
+# Runs by hand, or when the cleaned reviews or the tagging script change on this working branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: [review-engine-cleanup]
+    paths: ['data/reviews.json', 'src/phase_02/tag_reviews.py', 'src/phase_02/codebook.py']
+permissions:
+  contents: write
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install groq==1.7.0
+      - name: Tag
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python src/phase_02/tag_reviews.py
+      - name: Save the result to this branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tags.json
+          git diff --cached --quiet || git commit -m "Tag the cleaned reviews"
+          git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q

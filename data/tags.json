@@ -1,0 +1,9027 @@
+{
+"model": "openai/gpt-oss-120b",
+"tagged_on": "2026-12-25",
+"tags": [
+{
+"id": 0,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1,
+"topics": [
+5
+],
+"problem": true,
+"quote": "tried returning a top which didnt have the next size and turns out i cant"
+},
+{
+"id": 2,
+"topics": [
+2
+],
+"problem": true,
+"quote": "good reliable but product quality must be improved."
+},
+{
+"id": 3,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 4,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 5,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 6,
+"topics": [
+2
+],
+"problem": true,
+"quote": "concerns about the authenticity of the product received."
+},
+{
+"id": 7,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 8,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 9,
+"topics": [
+7
+],
+"problem": true,
+"quote": "Taking Platform charges, Other Apps are not charging Delivery fee if it is more than"
+},
+{
+"id": 10,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 11,
+"topics": [
+4
+],
+"problem": true,
+"quote": "Product Not Delivered but Marked as Delivered Very worst experience with Myntra."
+},
+{
+"id": 12,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 13,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 14,
+"topics": [
+5
+],
+"problem": true,
+"quote": "more than a month I still haven't received the item and now it's even not"
+},
+{
+"id": 15,
+"topics": [
+11
+],
+"problem": true,
+"quote": "automatic glitch h?????? product tray clicks automatic deincrease ho gye hai"
+},
+{
+"id": 16,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 17,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 18,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 19,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 20,
+"topics": [
+7
+],
+"problem": true,
+"quote": "product ka rate thora high hai kam ho sakta tha pr."
+},
+{
+"id": 21,
+"topics": [
+6
+],
+"problem": true,
+"quote": "no on-time delivery and pickup. ekart logistics keep rescheduling delivery."
+},
+{
+"id": 22,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 23,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 24,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 25,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 26,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 27,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 28,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 29,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 30,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 31,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 32,
+"topics": [
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 33,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 34,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 35,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 36,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 37,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 38,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 39,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 40,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 41,
+"topics": [
+2,
+6,
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 42,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 43,
+"topics": [
+7
+],
+"problem": true,
+"quote": "price of a few items got downgraded after ordering"
+},
+{
+"id": 44,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 45,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 46,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 47,
+"topics": [
+1,
+2,
+5
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 48,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 49,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 50,
+"topics": [
+5
+],
+"problem": true,
+"quote": "very bad return service...I'm very disappointed this time"
+},
+{
+"id": 51,
+"topics": [
+5
+],
+"problem": true,
+"quote": "myntra very bad experience.. mera parcel return nhi kiye hold pe dal diye lagbhag"
+},
+{
+"id": 52,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 53,
+"topics": [
+11
+],
+"problem": true,
+"quote": "very bad ui experience, and algo"
+},
+{
+"id": 54,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 55,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 56,
+"topics": [
+1,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 57,
+"topics": [
+2,
+7,
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 58,
+"topics": [
+6
+],
+"problem": true,
+"quote": "poor delivey service...this is the second time this is happening"
+},
+{
+"id": 59,
+"topics": [
+4
+],
+"problem": true,
+"quote": "leak product has delivered to me"
+},
+{
+"id": 60,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 61,
+"topics": [
+11
+],
+"problem": true,
+"quote": "deactivated/blocked my account all of a sudden"
+},
+{
+"id": 62,
+"topics": [
+2
+],
+"problem": true,
+"quote": "defective parts are being sold"
+},
+{
+"id": 63,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 64,
+"topics": [
+6
+],
+"problem": true,
+"quote": "item I ordered still hasn't arrived, even after three weeks"
+},
+{
+"id": 65,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 66,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Very disappointing customer support experience"
+},
+{
+"id": 67,
+"topics": [
+10
+],
+"problem": true,
+"quote": "not solve any problem if you complain"
+},
+{
+"id": 68,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 69,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 70,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 71,
+"topics": [
+7
+],
+"problem": true,
+"quote": "some products disappoint me"
+},
+{
+"id": 72,
+"topics": [
+11
+],
+"problem": true,
+"quote": "Not even 1 star worst application"
+},
+{
+"id": 73,
+"topics": [
+5,
+1
+],
+"problem": true,
+"quote": "unable to return the product or get my refund"
+},
+{
+"id": 74,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 75,
+"topics": [
+7
+],
+"problem": true,
+"quote": "I was scratching the coupon everyday only one day of the week will be scratch"
+},
+{
+"id": 76,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 77,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 78,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 79,
+"topics": [
+2
+],
+"problem": true,
+"quote": "product quality very bad on your platform and mislead price"
+},
+{
+"id": 80,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 81,
+"topics": [
+6
+],
+"problem": true,
+"quote": "they were giving delivery agent number which cant connect anytime"
+},
+{
+"id": 82,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 83,
+"topics": [
+4
+],
+"problem": true,
+"quote": "order deliver hi nhi karta hai"
+},
+{
+"id": 84,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 85,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 86,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 87,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 88,
+"topics": [
+5
+],
+"problem": true,
+"quote": "very bad return policy"
+},
+{
+"id": 89,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 90,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 91,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 92,
+"topics": [
+10
+],
+"problem": true,
+"quote": "worse customer response team"
+},
+{
+"id": 93,
+"topics": [
+5
+],
+"problem": true,
+"quote": "they never give refund"
+},
+{
+"id": 94,
+"topics": [
+6
+],
+"problem": true,
+"quote": "parcel delivery nahin ho raha hai"
+},
+{
+"id": 95,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 96,
+"topics": [
+6
+],
+"problem": true,
+"quote": "Useless myntra delivery delay"
+},
+{
+"id": 97,
+"topics": [
+5
+],
+"problem": true,
+"quote": "refund credited but not"
+},
+{
+"id": 98,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 99,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 100,
+"topics": [
+6
+],
+"problem": true,
+"quote": "some time items will delay It's took so long period"
+},
+{
+"id": 101,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 102,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 103,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 104,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 105,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 106,
+"topics": [
+10
+],
+"problem": true,
+"quote": "very worst services chor hai sale myntra wale"
+},
+{
+"id": 107,
+"topics": [
+5
+],
+"problem": true,
+"quote": "they sometimes don't pick up the order"
+},
+{
+"id": 108,
+"topics": [
+5
+],
+"problem": true,
+"quote": "they didn't give me my refund"
+},
+{
+"id": 109,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 110,
+"topics": [
+4
+],
+"problem": true,
+"quote": "bina order delivered kiye cancel kr diya"
+},
+{
+"id": 111,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 112,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 113,
+"topics": [
+5
+],
+"problem": true,
+"quote": "mujhe mera refund nhi mila"
+},
+{
+"id": 114,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 115,
+"topics": [
+5,
+3
+],
+"problem": true,
+"quote": "return is not being processed at all"
+},
+{
+"id": 116,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 117,
+"topics": [
+11
+],
+"problem": true,
+"quote": "account deactivate"
+},
+{
+"id": 118,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 119,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 120,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 121,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 122,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 123,
+"topics": [
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 124,
+"topics": [
+11
+],
+"problem": true,
+"quote": "My account was deactivated for security reasons but i didn't do anything wrong."
+},
+{
+"id": 125,
+"topics": [
+4
+],
+"problem": true,
+"quote": "ordered a belt and recieved a scarf instead."
+},
+{
+"id": 126,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 127,
+"topics": [
+4
+],
+"problem": true,
+"quote": "I received the order and the item is missing."
+},
+{
+"id": 128,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 129,
+"topics": [
+5
+],
+"problem": true,
+"quote": "product return lene ke liye 15days ho gaye lekin abhi tk nhi aaya"
+},
+{
+"id": 130,
+"topics": [
+6
+],
+"problem": true,
+"quote": "order product they didn't even delivered they are showing it is delivered status"
+},
+{
+"id": 131,
+"topics": [
+6
+],
+"problem": true,
+"quote": "too many problems in pick up. kabhi bhi call nahi ata"
+},
+{
+"id": 132,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 133,
+"topics": [
+4
+],
+"problem": true,
+"quote": "got max childrens trouser instead of shoes"
+},
+{
+"id": 134,
+"topics": [
+3
+],
+"problem": true,
+"quote": "Too much use of AI and fake photos for showcasing the clothes"
+},
+{
+"id": 135,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 136,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 137,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 138,
+"topics": [
+5
+],
+"problem": true,
+"quote": "didn't get my refund from order which they have itself cancelled"
+},
+{
+"id": 139,
+"topics": [
+2
+],
+"problem": true,
+"quote": "extremely disappointed with the quality of the products I am receiving"
+},
+{
+"id": 140,
+"topics": [
+2
+],
+"problem": true,
+"quote": "fake product sold in the name of real ones."
+},
+{
+"id": 141,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 142,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 143,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 144,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 145,
+"topics": [
+6
+],
+"problem": true,
+"quote": "doesn't deliver the product on the given date"
+},
+{
+"id": 146,
+"topics": [
+5
+],
+"problem": true,
+"quote": "order cancelled without any reason"
+},
+{
+"id": 147,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 148,
+"topics": [
+5
+],
+"problem": true,
+"quote": "refund system of this app is the worst"
+},
+{
+"id": 149,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 150,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 151,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 152,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 153,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 154,
+"topics": [
+6
+],
+"problem": true,
+"quote": "express delivery was very poor.. they mark the order as delivered and there is no way to get to the order"
+},
+{
+"id": 155,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 156,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 157,
+"topics": [
+10
+],
+"problem": true,
+"quote": "wrost app customer care not support"
+},
+{
+"id": 158,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 159,
+"topics": [
+4
+],
+"problem": true,
+"quote": "Received a completely different product from what I ordered."
+},
+{
+"id": 160,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 161,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 162,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 163,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 164,
+"topics": [
+6
+],
+"problem": true,
+"quote": "ZERO reattempt since"
+},
+{
+"id": 165,
+"topics": [
+5
+],
+"problem": true,
+"quote": "did nt got refund"
+},
+{
+"id": 166,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 167,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 168,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 169,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 170,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 171,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 172,
+"topics": [
+10
+],
+"problem": true,
+"quote": "no customer support I have such a bad experience"
+},
+{
+"id": 173,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 174,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 175,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 176,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 177,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 178,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 179,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 180,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 181,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 182,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 183,
+"topics": [
+6
+],
+"problem": true,
+"quote": "it was not delivered tht day they said that"
+},
+{
+"id": 184,
+"topics": [
+11
+],
+"problem": true,
+"quote": "very slow and buggy who is the architect of this app? I do not know who took the decision"
+},
+{
+"id": 185,
+"topics": [
+2,
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 186,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 187,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 188,
+"topics": [
+7,
+2
+],
+"problem": true,
+"quote": "sometimes overpriced items and often low quality and high pricing"
+},
+{
+"id": 189,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 190,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 191,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 192,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 193,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": "Recently have been receiving damaged products and on return the convenience charge is not being refunded"
+},
+{
+"id": 194,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 195,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 196,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 197,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 198,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 199,
+"topics": [
+6
+],
+"problem": true,
+"quote": "they are not delivering proper time, they say one date but it never comes"
+},
+{
+"id": 200,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 201,
+"topics": [
+5,
+6
+],
+"problem": true,
+"quote": "refund receive hua h mai bank gyi chek krai but jb paise aaye hi nhi"
+},
+{
+"id": 202,
+"topics": [
+4
+],
+"problem": true,
+"quote": "ordered 9 no and sent me 7 no"
+},
+{
+"id": 203,
+"topics": [
+3,
+5
+],
+"problem": true,
+"quote": "totally different from what it was in the picture"
+},
+{
+"id": 204,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 205,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 206,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 207,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 208,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 209,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 210,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 211,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 212,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 213,
+"topics": [
+5
+],
+"problem": true,
+"quote": "no refund for now i have ordered by mistake 8 orders"
+},
+{
+"id": 214,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 215,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 216,
+"topics": [
+6
+],
+"problem": true,
+"quote": "There is no information about my order.. customer care told it will arrive"
+},
+{
+"id": 217,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 218,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": "delivery partner takes the product while returning and then puts the status that delivery failure"
+},
+{
+"id": 219,
+"topics": [
+6
+],
+"problem": true,
+"quote": "bahut jyada let delivery Maine 26 ko order kiya tha"
+},
+{
+"id": 220,
+"topics": [
+12
+],
+"problem": true,
+"quote": "sometimes disappointed but all over good"
+},
+{
+"id": 221,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 222,
+"topics": [
+6
+],
+"problem": true,
+"quote": "my order is deleyed 3 days i couldn't able to contact them"
+},
+{
+"id": 223,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 224,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 225,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 226,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 227,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 228,
+"topics": [
+5
+],
+"problem": true,
+"quote": "site refused to returned the money citing it was never picked up"
+},
+{
+"id": 229,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 230,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 231,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 232,
+"topics": [
+5
+],
+"problem": true,
+"quote": "Refund Pending Very disappointing experience with Myntras return process"
+},
+{
+"id": 233,
+"topics": [
+2
+],
+"problem": true,
+"quote": "clothes are not much quality which i have ordered"
+},
+{
+"id": 234,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 235,
+"topics": [
+9
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 236,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 237,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 238,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 239,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 240,
+"topics": [
+7
+],
+"problem": true,
+"quote": "Annoying notifications and very disappointing rewards system given upon reviewing items"
+},
+{
+"id": 241,
+"topics": [
+11
+],
+"problem": true,
+"quote": "Too Many Attempts"
+},
+{
+"id": 242,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 243,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 244,
+"topics": [
+10
+],
+"problem": true,
+"quote": "worst experience ever why is it all AI generated texts"
+},
+{
+"id": 245,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 246,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 247,
+"topics": [
+2
+],
+"problem": true,
+"quote": "product quality is very low, and delivery takes a long time"
+},
+{
+"id": 248,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 249,
+"topics": [
+1
+],
+"problem": true,
+"quote": "Keep sending the wrong size for exchange"
+},
+{
+"id": 250,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 251,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delivery was late every time"
+},
+{
+"id": 252,
+"topics": [
+2
+],
+"problem": true,
+"quote": "quality is very good but packing iis not good"
+},
+{
+"id": 253,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 254,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 255,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delays it's delivery ,delivers the wrong,cheap order and then does not pick up"
+},
+{
+"id": 256,
+"topics": [
+11
+],
+"problem": true,
+"quote": "images are late showing, fix this"
+},
+{
+"id": 257,
+"topics": [
+7
+],
+"problem": true,
+"quote": "please don't charge the convenience fee for atleast ur regular buyers"
+},
+{
+"id": 258,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 259,
+"topics": [
+6
+],
+"problem": true,
+"quote": "Extremely disappointing and frustrating experience with Myntra. What is the point of showing a promised"
+},
+{
+"id": 260,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 261,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "product status shows as packed only and does not get deliver"
+},
+{
+"id": 262,
+"topics": [
+2,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 263,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 264,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 265,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 266,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 267,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 268,
+"topics": [
+7
+],
+"problem": true,
+"quote": "coupon is a fake. doesn't work"
+},
+{
+"id": 269,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 270,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 271,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 272,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 273,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 274,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 275,
+"topics": [
+5
+],
+"problem": true,
+"quote": "I did not get refund"
+},
+{
+"id": 276,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 277,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 278,
+"topics": [
+5
+],
+"problem": true,
+"quote": "Return Or Exchange Policy Pls Apply On Every Product"
+},
+{
+"id": 279,
+"topics": [
+10,
+6
+],
+"problem": true,
+"quote": "weeks and I still haven't received my order"
+},
+{
+"id": 280,
+"topics": [
+11
+],
+"problem": true,
+"quote": "this app is deactivate my ib"
+},
+{
+"id": 281,
+"topics": [
+4
+],
+"problem": true,
+"quote": "defective item and dont take it back"
+},
+{
+"id": 282,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 283,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 284,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 285,
+"topics": [
+7
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 286,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 287,
+"topics": [
+7
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 288,
+"topics": [
+11
+],
+"problem": true,
+"quote": "last few updates are really bad with respect to the browsing experience"
+},
+{
+"id": 289,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 290,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 291,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 292,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 293,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 294,
+"topics": [
+10
+],
+"problem": true,
+"quote": "cancelled my order without informing me"
+},
+{
+"id": 295,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 296,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 297,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 298,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 299,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 300,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 301,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 302,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Pathetic customer service, no replacement even after 15 days of complaint."
+},
+{
+"id": 303,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 304,
+"topics": [
+11
+],
+"problem": true,
+"quote": "sale notification with timer doesn't go when you clear all notifications."
+},
+{
+"id": 305,
+"topics": [
+6
+],
+"problem": true,
+"quote": "worst service delivery man never came and he canceled my exchange order"
+},
+{
+"id": 306,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 307,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 308,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 309,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 310,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 311,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 312,
+"topics": [
+6
+],
+"problem": true,
+"quote": "not receiving any of the orders, every orders getting cancelled."
+},
+{
+"id": 313,
+"topics": [
+3
+],
+"problem": true,
+"quote": "some products are not as per description mentioned on site"
+},
+{
+"id": 314,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 315,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 316,
+"topics": [
+6
+],
+"problem": true,
+"quote": "they cancelled my back to back 04 prepaid orders without any proper reason"
+},
+{
+"id": 317,
+"topics": [
+6
+],
+"problem": true,
+"quote": "product doesn't get delivered and it doesn't give refund too"
+},
+{
+"id": 318,
+"topics": [
+2
+],
+"problem": true,
+"quote": "Fake products delivered. Return request cancelled."
+},
+{
+"id": 319,
+"topics": [
+6
+],
+"problem": true,
+"quote": "worst delivery partner no coustomer care always say's ur pin is incorrect"
+},
+{
+"id": 320,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": "First they deliver the wrong product, when you ask for an exchange they refuse"
+},
+{
+"id": 321,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 322,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 323,
+"topics": [
+2,
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 324,
+"topics": [
+5
+],
+"problem": true,
+"quote": "2 products return money abhi tak nhinaya hai aj 25days se zyada"
+},
+{
+"id": 325,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 326,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 327,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 328,
+"topics": [
+11
+],
+"problem": true,
+"quote": "sometimes I place order and my money got deducted but order are not placed"
+},
+{
+"id": 329,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 330,
+"topics": [
+4
+],
+"problem": true,
+"quote": "because when I ordered my dress I can't get it they say this will come at 20th August"
+},
+{
+"id": 331,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 332,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 333,
+"topics": [
+1
+],
+"problem": true,
+"quote": "many fckng brands are on mhntra whose sizes vary so much compared to top brands"
+},
+{
+"id": 334,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 335,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 336,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 337,
+"topics": [
+5
+],
+"problem": true,
+"quote": "sabse faltu application 5 times my refund is not getting credited"
+},
+{
+"id": 338,
+"topics": [
+4
+],
+"problem": true,
+"quote": "The product was delivered on other locations and it showed me that product has been delivered"
+},
+{
+"id": 339,
+"topics": [
+7
+],
+"problem": true,
+"quote": "current myntra sale offer is a fake one"
+},
+{
+"id": 340,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delivery date given 31 but it not came I called delivery boy he told I"
+},
+{
+"id": 341,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 342,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 343,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 344,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 345,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 346,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 347,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 348,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 349,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 350,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 351,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 352,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 353,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 354,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 355,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 356,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 357,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 358,
+"topics": [
+7
+],
+"problem": true,
+"quote": "reduce platform fee if not possible then don't charge extra for COD"
+},
+{
+"id": 359,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 360,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 361,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 362,
+"topics": [
+10
+],
+"problem": true,
+"quote": "myntra product is very bad I have a very bad experience customer service third class"
+},
+{
+"id": 363,
+"topics": [
+2
+],
+"problem": true,
+"quote": "almost all of them turned out to be fake"
+},
+{
+"id": 364,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 365,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 366,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 367,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 368,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 369,
+"topics": [
+4
+],
+"problem": true,
+"quote": "I received a different one, old, torn off"
+},
+{
+"id": 370,
+"topics": [
+7
+],
+"problem": true,
+"quote": "additional platform fee on every order feels unnecessary"
+},
+{
+"id": 371,
+"topics": [
+5,
+6
+],
+"problem": true,
+"quote": "whenever I returned any product, the delivery executive make a scene"
+},
+{
+"id": 372,
+"topics": [
+5,
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 373,
+"topics": [
+10
+],
+"problem": true,
+"quote": "there is no way contacting customer care"
+},
+{
+"id": 374,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 375,
+"topics": [
+7,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 376,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 377,
+"topics": [
+5
+],
+"problem": true,
+"quote": "Myntra cancelled my order without any proper notice"
+},
+{
+"id": 378,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 379,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 380,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 381,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 382,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 383,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Worst customer support, their chat agents don't even know how to check the requests raised on return"
+},
+{
+"id": 384,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 385,
+"topics": [
+7
+],
+"problem": true,
+"quote": "Unnecessary Platform Fees increasing a product price"
+},
+{
+"id": 386,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 387,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 388,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 389,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 390,
+"topics": [
+10
+],
+"problem": true,
+"quote": "worst customer care experience... my query have been unsolved from 1 month"
+},
+{
+"id": 391,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 392,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 393,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 394,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 395,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 396,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 397,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 398,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 399,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 400,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 401,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 402,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "Terrible experience with the delivery system and customer service"
+},
+{
+"id": 403,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 404,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 405,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 406,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": "I bought an item but it delivered a different item"
+},
+{
+"id": 407,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 408,
+"topics": [
+4
+],
+"problem": true,
+"quote": "promising that you will not get what you ordered"
+},
+{
+"id": 409,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 410,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 411,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 412,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 413,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 414,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 415,
+"topics": [
+4,
+6
+],
+"problem": true,
+"quote": "without delivering the product they updated the item delivered in app"
+},
+{
+"id": 416,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 417,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 418,
+"topics": [
+5
+],
+"problem": true,
+"quote": "non user friendly, mainly with cancellation and return policy"
+},
+{
+"id": 419,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 420,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 421,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "order has been delayed since a week . ekart messaged me"
+},
+{
+"id": 422,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 423,
+"topics": [
+6
+],
+"problem": true,
+"quote": "required some shorter delivery time"
+},
+{
+"id": 424,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 425,
+"topics": [
+6
+],
+"problem": true,
+"quote": "they cancel your order on the day of delivery"
+},
+{
+"id": 426,
+"topics": [
+4
+],
+"problem": true,
+"quote": "company give me shirt TWO times it's very bad experience"
+},
+{
+"id": 427,
+"topics": [
+4,
+10
+],
+"problem": true,
+"quote": "parcel is missing and it's marked delivered, which is falsely marked"
+},
+{
+"id": 428,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 429,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 430,
+"topics": [
+6
+],
+"problem": true,
+"quote": "please improve delivery on time specified in the App"
+},
+{
+"id": 431,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 432,
+"topics": [
+11
+],
+"problem": true,
+"quote": "it is not showing the delivery agent contact details"
+},
+{
+"id": 433,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 434,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 435,
+"topics": [
+4,
+2
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 436,
+"topics": [
+11,
+10
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 437,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 438,
+"topics": [
+2,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 439,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 440,
+"topics": [
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 441,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 442,
+"topics": [
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 443,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 444,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 445,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 446,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 447,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 448,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 449,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 450,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 451,
+"topics": [
+6
+],
+"problem": true,
+"quote": "failed to deliver my product even 10 days after shipping completed"
+},
+{
+"id": 452,
+"topics": [
+2
+],
+"problem": true,
+"quote": "Most of the times I have got damaged products"
+},
+{
+"id": 453,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 454,
+"topics": [
+11
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 455,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 456,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 457,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 458,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 459,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 460,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 461,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 462,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 463,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 464,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 465,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 466,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 467,
+"topics": [
+5
+],
+"problem": true,
+"quote": "sometimes I have to do exchange that's why rating is 4"
+},
+{
+"id": 468,
+"topics": [
+11
+],
+"problem": true,
+"quote": "App is a little jittery but works fine and responsive too"
+},
+{
+"id": 469,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 470,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 471,
+"topics": [
+5
+],
+"problem": true,
+"quote": "does not return money on exchange or returns"
+},
+{
+"id": 472,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 473,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 474,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 475,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 476,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 477,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 478,
+"topics": [
+5
+],
+"problem": true,
+"quote": "he didn't complete my return"
+},
+{
+"id": 479,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 480,
+"topics": [
+5,
+6
+],
+"problem": true,
+"quote": "it was damaged so you will get refund but this almost took a week"
+},
+{
+"id": 481,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 482,
+"topics": [
+4
+],
+"problem": true,
+"quote": "They don't send the item you see when you order, they send what they think they like."
+},
+{
+"id": 483,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 484,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 485,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 486,
+"topics": [
+11
+],
+"problem": true,
+"quote": "suspended my account without clearly explaining what violation I committed"
+},
+{
+"id": 487,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 488,
+"topics": [
+5
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 489,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 490,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 491,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 492,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 493,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 494,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 495,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 496,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 497,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 498,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 499,
+"topics": [
+4
+],
+"problem": true,
+"quote": "Sent me used & different colour shirts and I raised return than decline return request"
+},
+{
+"id": 500,
+"topics": [
+9
+],
+"problem": true,
+"quote": "if don't want genuine feedback then remove it from your website"
+},
+{
+"id": 501,
+"topics": [
+6
+],
+"problem": true,
+"quote": "not delivered product to my location main khud ja kr leke aaya hu myntra hub sri ganganagar se service achi nhi h"
+},
+{
+"id": 502,
+"topics": [
+11
+],
+"problem": true,
+"quote": "very bad and nonsense app and services. not recommended to anyone"
+},
+{
+"id": 503,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 504,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 505,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 506,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 507,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 508,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 509,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 510,
+"topics": [
+6,
+7,
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 511,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 512,
+"topics": [
+10
+],
+"problem": true,
+"quote": "coustomer care service is very very very bad . Messho's coustomer care is very good"
+},
+{
+"id": 513,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "they will not deliver your order on time and you can't even see for yourself the location tag"
+},
+{
+"id": 514,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 515,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 516,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 517,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 518,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 519,
+"topics": [
+11
+],
+"problem": true,
+"quote": "MY ACCOUNT GOT DEACTIVATED WITH OUT REASON , PLEASE REACTIVATE MY ACCOUNT ."
+},
+{
+"id": 520,
+"topics": [
+8,
+11,
+5
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 521,
+"topics": [
+10,
+6
+],
+"problem": true,
+"quote": "this one star is myntra customer care service. limited options given in chat boat."
+},
+{
+"id": 522,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 523,
+"topics": [
+6
+],
+"problem": true,
+"quote": "not delivering order on time worst company ever I saw"
+},
+{
+"id": 524,
+"topics": [
+7,
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 525,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 526,
+"topics": [
+5,
+10,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 527,
+"topics": [
+11,
+6,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 528,
+"topics": [
+11
+],
+"problem": true,
+"quote": "they block the account without any reason if you return the items."
+},
+{
+"id": 529,
+"topics": [
+6,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 530,
+"topics": [
+7,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 531,
+"topics": [
+4
+],
+"problem": true,
+"quote": "I ordered 2 items bt received only one items and mayntra not accept my complaint"
+},
+{
+"id": 532,
+"topics": [
+4,
+1
+],
+"problem": true,
+"quote": "poor service order kch aur do aata kch aur hai size main"
+},
+{
+"id": 533,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 534,
+"topics": [
+4,
+5,
+10
+],
+"problem": true,
+"quote": "DO NOT USE THIS APP. 8/10 times they send you a completely different product"
+},
+{
+"id": 535,
+"topics": [
+5
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 536,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "very worst experience during shopping. I wanted to exchange the product I placed the exchange but due to their problem they didn't deliver the product"
+},
+{
+"id": 537,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 538,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 539,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 540,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "order was kept pending for 15 days, despite repeated follow-ups"
+},
+{
+"id": 541,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 542,
+"topics": [
+10
+],
+"problem": true,
+"quote": "inki meera nam ki call receiver ne quaries solve krne ke nam pe timepass lga rakha hai"
+},
+{
+"id": 543,
+"topics": [
+4,
+10
+],
+"problem": true,
+"quote": "Horrible customer service. they will deliver wrong product and then refuse to pick it up"
+},
+{
+"id": 544,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 545,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 546,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 547,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 548,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 549,
+"topics": [
+5,
+4
+],
+"problem": true,
+"quote": "worstest app item which i ordered cancelled automatically"
+},
+{
+"id": 550,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 551,
+"topics": [
+6,
+7
+],
+"problem": true,
+"quote": "not good at all myntra delay orders from past year not delivered from time to time."
+},
+{
+"id": 552,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 553,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 554,
+"topics": [
+2,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 555,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 556,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 557,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 558,
+"topics": [
+11,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 559,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 560,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 561,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 562,
+"topics": [
+6
+],
+"problem": true,
+"quote": "my order does not reached in 10 days"
+},
+{
+"id": 563,
+"topics": [
+11
+],
+"problem": true,
+"quote": "why I cant download you any personal dusman or wat.."
+},
+{
+"id": 564,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 565,
+"topics": [
+4
+],
+"problem": true,
+"quote": "never order anything from this app, I have order a shade, woh shade aaya nhi"
+},
+{
+"id": 566,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 567,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 568,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 569,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 570,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 571,
+"topics": [
+4
+],
+"problem": true,
+"quote": "I ordered a snap up brand speaker and I received it used"
+},
+{
+"id": 572,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 573,
+"topics": [
+4
+],
+"problem": true,
+"quote": "I received heavily used clothes with strong perfume and safety pin pinned."
+},
+{
+"id": 574,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 575,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 576,
+"topics": [
+6
+],
+"problem": true,
+"quote": "My delivery date was on 27 th August i didn't receive product after 31 August."
+},
+{
+"id": 577,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 578,
+"topics": [
+4
+],
+"problem": true,
+"quote": "they on purpose send u the wrong product....cheap quality and when u try to exchange they tell u exchage is on the way then last moment cancel your return"
+},
+{
+"id": 579,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 580,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 581,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 582,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 583,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "Pickup Failed and my refund is still pending"
+},
+{
+"id": 584,
+"topics": [
+4,
+2
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 585,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 586,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 587,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 588,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 589,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 590,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 591,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 592,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 593,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 594,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 595,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 596,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "unable to exchange it because the tag is missing"
+},
+{
+"id": 597,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 598,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 599,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "delivery too late"
+},
+{
+"id": 600,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 601,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 602,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 603,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 604,
+"topics": [
+5
+],
+"problem": true,
+"quote": "very much amount deducted when return"
+},
+{
+"id": 605,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 606,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 607,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 608,
+"topics": [
+2,
+5
+],
+"problem": true,
+"quote": "extremely poor quality, and it is definitely not worth the price"
+},
+{
+"id": 609,
+"topics": [
+7
+],
+"problem": true,
+"quote": "bahut high price Hai"
+},
+{
+"id": 610,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 611,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delayed the delivery and blame us by saying order rescheduled"
+},
+{
+"id": 612,
+"topics": [
+7
+],
+"problem": true,
+"quote": "please reduce platform fees.. it's too high"
+},
+{
+"id": 613,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 614,
+"topics": [
+2,
+11
+],
+"problem": true,
+"quote": "product quality very bad. I exchanged once and the quality was even worse"
+},
+{
+"id": 615,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 616,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 617,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 618,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 619,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "delivery boy order khud deliver karke product rakh lete hai aur complaint karo to"
+},
+{
+"id": 620,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 621,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 622,
+"topics": [
+4
+],
+"problem": true,
+"quote": "mujhe different product de diya or return v nhi kiya the"
+},
+{
+"id": 623,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 624,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 625,
+"topics": [
+5
+],
+"problem": true,
+"quote": "I had a really bad experience with Myntra while trying to return a product."
+},
+{
+"id": 626,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 627,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 628,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 629,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 630,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 631,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 632,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 633,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 634,
+"topics": [
+5
+],
+"problem": true,
+"quote": "aap return charges q lete hoeverytime favorite but please change the return policy"
+},
+{
+"id": 635,
+"topics": [
+11
+],
+"problem": true,
+"quote": "app is very slow recently..not able to browse for products"
+},
+{
+"id": 636,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 637,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Customer support so bad. it's been 7 days since order no proper tracking"
+},
+{
+"id": 638,
+"topics": [
+4
+],
+"problem": true,
+"quote": "This app is like an online scam centre. They will deliver wrong products"
+},
+{
+"id": 639,
+"topics": [
+6
+],
+"problem": true,
+"quote": "please change your delivery partner. such pathetic service."
+},
+{
+"id": 640,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 641,
+"topics": [
+6,
+5
+],
+"problem": true,
+"quote": "delivery ajent mujhe 2 din se order nhi delivered kr raha hai"
+},
+{
+"id": 642,
+"topics": [
+10
+],
+"problem": true,
+"quote": "they will take years to approve it so that you don't get a commission"
+},
+{
+"id": 643,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 644,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 645,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 646,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 647,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 648,
+"topics": [
+5
+],
+"problem": true,
+"quote": "refund in they app but not received in my phone pay 4000 rs"
+},
+{
+"id": 649,
+"topics": [
+6,
+5
+],
+"problem": true,
+"quote": "order delivered, don't download this very disappointed"
+},
+{
+"id": 650,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 651,
+"topics": [
+5,
+2,
+6
+],
+"problem": true,
+"quote": "you cancel order without even letting the customer know"
+},
+{
+"id": 652,
+"topics": [
+7
+],
+"problem": true,
+"quote": "23 inr platform fee is insane"
+},
+{
+"id": 653,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 654,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 655,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 656,
+"topics": [
+6,
+7
+],
+"problem": true,
+"quote": "Delivery date must be fixed to adjust ourselves"
+},
+{
+"id": 657,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 658,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "parcel marked as delivered but no actual delivery was made"
+},
+{
+"id": 659,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 660,
+"topics": [
+12
+],
+"problem": true,
+"quote": "fraud now..... don't purchase anything"
+},
+{
+"id": 661,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 662,
+"topics": [
+11
+],
+"problem": true,
+"quote": "deactivated my account and I'm unable to reach the customer service"
+},
+{
+"id": 663,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 664,
+"topics": [
+5
+],
+"problem": true,
+"quote": "delivery agent refused to accept the returned watch"
+},
+{
+"id": 665,
+"topics": [
+6
+],
+"problem": true,
+"quote": "Marking Prepaid Orders as Delivered without delivering to customers"
+},
+{
+"id": 666,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 667,
+"topics": [
+6
+],
+"problem": true,
+"quote": "poor packaging and forcing me for for review"
+},
+{
+"id": 668,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 669,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 670,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 671,
+"topics": [
+5
+],
+"problem": true,
+"quote": "not giving any seal tag on order and if I exchange it they are not accepting it"
+},
+{
+"id": 672,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 673,
+"topics": [
+5
+],
+"problem": true,
+"quote": "return policy is very worst and their customer care support are always misguided"
+},
+{
+"id": 674,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 675,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Myntra is not giving the resolution instead my issues are closed and deleted"
+},
+{
+"id": 676,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 677,
+"topics": [
+7
+],
+"problem": true,
+"quote": "they charge for experience"
+},
+{
+"id": 678,
+"topics": [
+7
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 679,
+"topics": [
+5
+],
+"problem": true,
+"quote": "they'll send untide tag and then they'll only reject returns"
+},
+{
+"id": 680,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 681,
+"topics": [
+5
+],
+"problem": true,
+"quote": "amount not credited"
+},
+{
+"id": 682,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 683,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 684,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 685,
+"topics": [
+10
+],
+"problem": true,
+"quote": "never accept there fault and will never resolve your query"
+},
+{
+"id": 686,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 687,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 688,
+"topics": [
+12
+],
+"problem": true,
+"quote": "now a days Myntra has been worse day by day"
+},
+{
+"id": 689,
+"topics": [
+7
+],
+"problem": true,
+"quote": "COD is not available.Payment option is not available"
+},
+{
+"id": 690,
+"topics": [
+4
+],
+"problem": true,
+"quote": "fake damage product provide to me"
+},
+{
+"id": 691,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 692,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 693,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 694,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 695,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 696,
+"topics": [
+4
+],
+"problem": true,
+"quote": "took money but didn't deliver the goods"
+},
+{
+"id": 697,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 698,
+"topics": [
+6
+],
+"problem": true,
+"quote": "rakhi not delever on time"
+},
+{
+"id": 699,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 700,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 701,
+"topics": [
+2,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 702,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 703,
+"topics": [
+2,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 704,
+"topics": [
+6,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 705,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 706,
+"topics": [
+3,
+2,
+10
+],
+"problem": true,
+"quote": "products do not match the images displayed"
+},
+{
+"id": 707,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 708,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "Most useless return experience. No one comes for pickup"
+},
+{
+"id": 709,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 710,
+"topics": [
+7
+],
+"problem": true,
+"quote": "Myntra stopped giving myncash"
+},
+{
+"id": 711,
+"topics": [
+11,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 712,
+"topics": [
+6,
+5
+],
+"problem": true,
+"quote": "Delivery fails and you are left with no other option than to cancel"
+},
+{
+"id": 713,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 714,
+"topics": [
+6,
+10,
+11
+],
+"problem": true,
+"quote": "express delivery, but it is always delayed"
+},
+{
+"id": 715,
+"topics": [
+2,
+7,
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 716,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 717,
+"topics": [
+11,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 718,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "delivery agent denied to take the order due to the brand name tag"
+},
+{
+"id": 719,
+"topics": [
+5,
+6
+],
+"problem": true,
+"quote": "did not helped me"
+},
+{
+"id": 720,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 721,
+"topics": [
+6
+],
+"problem": true,
+"quote": "very worst app not delivering my parcel on time and also not informing anything related to my parcel"
+},
+{
+"id": 722,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 723,
+"topics": [
+4
+],
+"problem": true,
+"quote": "most of the product is misproduct after order"
+},
+{
+"id": 724,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 725,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 726,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 727,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 728,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 729,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 730,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 731,
+"topics": [
+4
+],
+"problem": true,
+"quote": "ordered a Product and payed online it's doesn't delivered but in app shows its delivered"
+},
+{
+"id": 732,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 733,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 734,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 735,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 736,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 737,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 738,
+"topics": [
+6
+],
+"problem": true,
+"quote": "ordered a product before 10 days and it has been delay I am calling the customer care"
+},
+{
+"id": 739,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 740,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 741,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 742,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 743,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 744,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 745,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 746,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 747,
+"topics": [
+4
+],
+"problem": true,
+"quote": "They cancel order by themselves on the day of delivery"
+},
+{
+"id": 748,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 749,
+"topics": [
+7
+],
+"problem": true,
+"quote": "very bad app experience and very high prices and product not se expected"
+},
+{
+"id": 750,
+"topics": [
+5
+],
+"problem": true,
+"quote": "The exchange policy is on papers only, Seemed like some kind of scam"
+},
+{
+"id": 751,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 752,
+"topics": [
+4
+],
+"problem": true,
+"quote": "My order was cancelled by Myntra without my consent/confirmation"
+},
+{
+"id": 753,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 754,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 755,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 756,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 757,
+"topics": [
+11
+],
+"problem": true,
+"quote": "Do not like the latest search filters. They are slow"
+},
+{
+"id": 758,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 759,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 760,
+"topics": [
+7,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 761,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 762,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 763,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 764,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "cancelled my order without any reason, but still havent processed my refund"
+},
+{
+"id": 765,
+"topics": [
+2,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 766,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": "delivered other things but not that product you ordered"
+},
+{
+"id": 767,
+"topics": [
+10
+],
+"problem": true,
+"quote": "poor customer care"
+},
+{
+"id": 768,
+"topics": [
+10
+],
+"problem": true,
+"quote": "customer care unsatisfying"
+},
+{
+"id": 769,
+"topics": [
+2,
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 770,
+"topics": [
+11
+],
+"problem": true,
+"quote": "account suspended or deactivate"
+},
+{
+"id": 771,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 772,
+"topics": [
+5,
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 773,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "don't update the return request in the app nor they give the refund on time"
+},
+{
+"id": 774,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 775,
+"topics": [
+2,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 776,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 777,
+"topics": [
+2,
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 778,
+"topics": [
+12
+],
+"problem": true,
+"quote": "totally scam don't belive them"
+},
+{
+"id": 779,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 780,
+"topics": [
+6
+],
+"problem": true,
+"quote": "prepaid order was marked as delivered even though I never received it"
+},
+{
+"id": 781,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 782,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 783,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 784,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 785,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 786,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 787,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 788,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 789,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 790,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 791,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 792,
+"topics": [
+10
+],
+"problem": true,
+"quote": "No way to talk to a Human Customer Care representative"
+},
+{
+"id": 793,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 794,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 795,
+"topics": [
+4
+],
+"problem": true,
+"quote": "delivered completely different product of 6 plastic glasses"
+},
+{
+"id": 796,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 797,
+"topics": [
+6
+],
+"problem": true,
+"quote": "I am facing delivery delays with almost every order I place on Myntra"
+},
+{
+"id": 798,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 799,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 800,
+"topics": [
+2,
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 801,
+"topics": [
+5,
+10
+],
+"problem": true,
+"quote": "return or exchange, as a huge amount of money gets deducted"
+},
+{
+"id": 802,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 803,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 804,
+"topics": [
+6,
+5
+],
+"problem": true,
+"quote": "product delivery keeps getting delayed without any proper updates"
+},
+{
+"id": 805,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 806,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "product not delivered in time and when I try to call customer care they all are Ai"
+},
+{
+"id": 807,
+"topics": [
+2,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 808,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 809,
+"topics": [
+12
+],
+"problem": true,
+"quote": "trust issue with this app fake app"
+},
+{
+"id": 810,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 811,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 812,
+"topics": [
+11
+],
+"problem": true,
+"quote": "very poor in privacy and safety on my account"
+},
+{
+"id": 813,
+"topics": [
+10,
+5
+],
+"problem": true,
+"quote": "worst customer service and return request policy ever"
+},
+{
+"id": 814,
+"topics": [
+5
+],
+"problem": true,
+"quote": "they don't refund platform fee and cash on delivery handling charges"
+},
+{
+"id": 815,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 816,
+"topics": [
+11
+],
+"problem": true,
+"quote": "gallery does not open"
+},
+{
+"id": 817,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 818,
+"topics": [
+11
+],
+"problem": true,
+"quote": "Pic in pic mode not working for myntra app"
+},
+{
+"id": 819,
+"topics": [
+11
+],
+"problem": true,
+"quote": "Myntra terminated my account and has no respect for its customers"
+},
+{
+"id": 820,
+"topics": [
+6,
+2
+],
+"problem": true,
+"quote": "very bad response myntra not proper time delivery product very fake"
+},
+{
+"id": 821,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 822,
+"topics": [
+4,
+10
+],
+"problem": true,
+"quote": "received a different brand. when I tried to exchange the size, the delivery"
+},
+{
+"id": 823,
+"topics": [
+7
+],
+"problem": true,
+"quote": "prices increase, this is a very bad thing"
+},
+{
+"id": 824,
+"topics": [
+2
+],
+"problem": true,
+"quote": "bahut hi bekar bekar app Abhishek se galti se bhi Saman mat mangae product jo"
+},
+{
+"id": 825,
+"topics": [
+6,
+2
+],
+"problem": true,
+"quote": "delivery was delayed like 5 times They always changed the date and when the delivery"
+},
+{
+"id": 826,
+"topics": [
+11
+],
+"problem": true,
+"quote": "deactivated in my account"
+},
+{
+"id": 827,
+"topics": [
+6
+],
+"problem": true,
+"quote": "location doesn't show in their maps"
+},
+{
+"id": 828,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 829,
+"topics": [
+10
+],
+"problem": true,
+"quote": "no customer care service they doesn't care about their customers"
+},
+{
+"id": 830,
+"topics": [
+5
+],
+"problem": true,
+"quote": "return policy is very bad ,they rejected return for some products"
+},
+{
+"id": 831,
+"topics": [
+4
+],
+"problem": true,
+"quote": "We received the wrong product and raised a replacement request"
+},
+{
+"id": 832,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 833,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 834,
+"topics": [
+6
+],
+"problem": true,
+"quote": "unable to place cash on delivery order"
+},
+{
+"id": 835,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 836,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 837,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 838,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 839,
+"topics": [
+6
+],
+"problem": true,
+"quote": "Delivery is not on time"
+},
+{
+"id": 840,
+"topics": [
+4
+],
+"problem": true,
+"quote": "sent a stone instead of a perfume"
+},
+{
+"id": 841,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 842,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 843,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 844,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 845,
+"topics": [
+10
+],
+"problem": true,
+"quote": "account got deactivated and the customer care is not responding"
+},
+{
+"id": 846,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 847,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 848,
+"topics": [
+11
+],
+"problem": true,
+"quote": "worst applications I've ever seen"
+},
+{
+"id": 849,
+"topics": [
+5
+],
+"problem": true,
+"quote": "money does not refund"
+},
+{
+"id": 850,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 851,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 852,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 853,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 854,
+"topics": [
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 855,
+"topics": [
+9
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 856,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 857,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 858,
+"topics": [
+4
+],
+"problem": true,
+"quote": "delivered a product that was already around two years old"
+},
+{
+"id": 859,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 860,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 861,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 862,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delivery is getting too much delayed during festive season. poor behaviour"
+},
+{
+"id": 863,
+"topics": [
+6
+],
+"problem": true,
+"quote": "order will be delivered by 27 th aug 2026 and today date is 29 still the order is not delivered"
+},
+{
+"id": 864,
+"topics": [
+4
+],
+"problem": true,
+"quote": "they canceled the order which was out for delivery the app is not trustworthy"
+},
+{
+"id": 865,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 866,
+"topics": [
+6
+],
+"problem": true,
+"quote": "product reached nearby hub since a week still not delivered even on promised date."
+},
+{
+"id": 867,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 868,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 869,
+"topics": [
+6
+],
+"problem": true,
+"quote": "in name of express delivery not get my product even after 5-6 days."
+},
+{
+"id": 870,
+"topics": [
+6
+],
+"problem": true,
+"quote": "order got delayed and they gave me a fake ai call which clearly can't understand"
+},
+{
+"id": 871,
+"topics": [
+7
+],
+"problem": true,
+"quote": "some expensive"
+},
+{
+"id": 872,
+"topics": [
+7
+],
+"problem": true,
+"quote": "prices of product is little bit high"
+},
+{
+"id": 873,
+"topics": [
+11
+],
+"problem": true,
+"quote": "hangs, pictures added on reviews don't open, unable to add item in cart."
+},
+{
+"id": 874,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 875,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 876,
+"topics": [
+4
+],
+"problem": true,
+"quote": "Cancelling without consent, not delivering and keeping it for 2 months"
+},
+{
+"id": 877,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 878,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 879,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 880,
+"topics": [
+12
+],
+"problem": true,
+"quote": "worst app they not good service"
+},
+{
+"id": 881,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 882,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 883,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 884,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 885,
+"topics": [
+12
+],
+"problem": true,
+"quote": "AI generated models for clothing and makeup.it is ruining expirence"
+},
+{
+"id": 886,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delivery time is so late"
+},
+{
+"id": 887,
+"topics": [
+5
+],
+"problem": true,
+"quote": "they just put the label \"refunded\", I did not even receive my money back"
+},
+{
+"id": 888,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 889,
+"topics": [
+5
+],
+"problem": true,
+"quote": "app cancelled the product. very bad experience."
+},
+{
+"id": 890,
+"topics": [
+11
+],
+"problem": true,
+"quote": "absolutely pathetic interface and a lousy support/help desk!"
+},
+{
+"id": 891,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 892,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 893,
+"topics": [
+7
+],
+"problem": true,
+"quote": "don't buy anything from here they'll always manipulate you in prices"
+},
+{
+"id": 894,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Customer service is non existent. Distraught after the useless experience."
+},
+{
+"id": 895,
+"topics": [
+9
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 896,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 897,
+"topics": [
+8
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 898,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 899,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 900,
+"topics": [
+6,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 901,
+"topics": [
+10,
+5
+],
+"problem": true,
+"quote": "automatically cancel your order without inform you"
+},
+{
+"id": 902,
+"topics": [
+11,
+6,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 903,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 904,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 905,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 906,
+"topics": [
+7,
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 907,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 908,
+"topics": [
+6,
+2,
+11
+],
+"problem": true,
+"quote": "does not deliver on time"
+},
+{
+"id": 909,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": "vry slow delivery"
+},
+{
+"id": 910,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 911,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 912,
+"topics": [
+11,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 913,
+"topics": [
+6,
+10,
+7
+],
+"problem": true,
+"quote": "issue is not resolved"
+},
+{
+"id": 914,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 915,
+"topics": [
+2,
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 916,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 917,
+"topics": [
+2,
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 918,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 919,
+"topics": [
+6
+],
+"problem": true,
+"quote": "didn't get orders shipped already 3 days before"
+},
+{
+"id": 920,
+"topics": [
+10
+],
+"problem": true,
+"quote": "very bad customer service. No proper response from them after sales."
+},
+{
+"id": 921,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 922,
+"topics": [
+10
+],
+"problem": true,
+"quote": "worst experience ever and no support"
+},
+{
+"id": 923,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 924,
+"topics": [
+6,
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 925,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 926,
+"topics": [
+5,
+6,
+10
+],
+"problem": true,
+"quote": "product of different colour and delayed pickup and return ,now they have closed the return window"
+},
+{
+"id": 927,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 928,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 929,
+"topics": [
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 930,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 931,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 932,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 933,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 934,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 935,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 936,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 937,
+"topics": [
+11
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 938,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 939,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 940,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 941,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Very pathetic service and they are not taking ownership for their own issue"
+},
+{
+"id": 942,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 943,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 944,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 945,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 946,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 947,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 948,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 949,
+"topics": [
+10
+],
+"problem": true,
+"quote": "weak customer support, when connecting they assign some AI assistant that is aweful"
+},
+{
+"id": 950,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 951,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 952,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 953,
+"topics": [
+4
+],
+"problem": true,
+"quote": "received the wrong product instead of what I actually ordered"
+},
+{
+"id": 954,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 955,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 956,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 957,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 958,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 959,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 960,
+"topics": [
+4
+],
+"problem": true,
+"quote": "getting used cord set before that paid online for the products and I am"
+},
+{
+"id": 961,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 962,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 963,
+"topics": [
+2,
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 964,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 965,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 966,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 967,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 968,
+"topics": [
+6
+],
+"problem": true,
+"quote": "Bad delivery experience. Not happy with order cancellation"
+},
+{
+"id": 969,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 970,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 971,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 972,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 973,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 974,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 975,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 976,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 977,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 978,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 979,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 980,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 981,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 982,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 983,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 984,
+"topics": [
+6
+],
+"problem": true,
+"quote": "order was not delivered,so i cancel"
+},
+{
+"id": 985,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 986,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 987,
+"topics": [
+4,
+5
+],
+"problem": true,
+"quote": "Wrong Product/Colour Delivered & Exchange Denied"
+},
+{
+"id": 988,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 989,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 990,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delivery partner is not ready to deliver product on my given location"
+},
+{
+"id": 991,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 992,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 993,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 994,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 995,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 996,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 997,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 998,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 999,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1000,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1001,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1002,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1003,
+"topics": [
+5
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1004,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1005,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1006,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1007,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1008,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1009,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1010,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1011,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1012,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1013,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1014,
+"topics": [
+6
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1015,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1016,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1017,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1018,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1019,
+"topics": [
+9
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1020,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1021,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1022,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1023,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1024,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1025,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1026,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1027,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1028,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1029,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1030,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1031,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1032,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1033,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1034,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1035,
+"topics": [
+6
+],
+"problem": true,
+"quote": "delivery will improve lil bit faster"
+},
+{
+"id": 1036,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1037,
+"topics": [
+10
+],
+"problem": true,
+"quote": "file upload option in customer chat doesnt seems to be working"
+},
+{
+"id": 1038,
+"topics": [
+10
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1039,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1040,
+"topics": [
+1,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1041,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1042,
+"topics": [
+6
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1043,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1044,
+"topics": [
+4,
+10,
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1045,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1046,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1047,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1048,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1049,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1050,
+"topics": [
+11,
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1051,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Pathetic customer support.. Myntra customer support is a masterclass in scripted responses."
+},
+{
+"id": 1052,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1053,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1054,
+"topics": [
+1
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1055,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1056,
+"topics": [
+7,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1057,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1058,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1059,
+"topics": [
+11
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1060,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1061,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1062,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1063,
+"topics": [
+5,
+6
+],
+"problem": true,
+"quote": "They dont deliver the products properly, and they dont even provide refunds."
+},
+{
+"id": 1064,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1065,
+"topics": [
+5
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1066,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1067,
+"topics": [
+4
+],
+"problem": true,
+"quote": "Myntra is currently sending the wrong product with almost every order."
+},
+{
+"id": 1068,
+"topics": [
+10
+],
+"problem": true,
+"quote": "they are neither exchanging not picking up my order and when i contact customer service"
+},
+{
+"id": 1069,
+"topics": [
+4
+],
+"problem": true,
+"quote": "dress is completely different but same brand n also comes with seal tagg intact"
+},
+{
+"id": 1070,
+"topics": [
+5
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1071,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1072,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1073,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1074,
+"topics": [
+1,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1075,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1076,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1077,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1078,
+"topics": [
+11
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1079,
+"topics": [
+1,
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1080,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1081,
+"topics": [
+2
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1082,
+"topics": [
+10
+],
+"problem": true,
+"quote": "After order I wanted to change my address immediately but u didnt allow"
+},
+{
+"id": 1276,
+"topics": [
+4
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1282,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1292,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1294,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1295,
+"topics": [
+1
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1296,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1297,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1298,
+"topics": [
+1
+],
+"problem": true,
+"quote": "Size chart is so incorrect. They sent 2 size small than my actual measurements."
+},
+{
+"id": 1299,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1300,
+"topics": [
+1
+],
+"problem": true,
+"quote": "But disappointed by size"
+},
+{
+"id": 1301,
+"topics": [
+2
+],
+"problem": true,
+"quote": "Shein quality and hence never ordered from them"
+},
+{
+"id": 1302,
+"topics": [
+1
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1303,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1313,
+"topics": [
+7
+],
+"problem": true,
+"quote": ""
+},
+{
+"id": 1314,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1315,
+"topics": [
+6
+],
+"problem": true,
+"quote": "discounted ones come under the pathetic \" not deliverable ro the selected pincode \" category"
+},
+{
+"id": 1316,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1317,
+"topics": [
+6
+],
+"problem": true,
+"quote": "They deliver to none ! That's their way of not letting customers"
+},
+{
+"id": 1318,
+"topics": [
+6
+],
+"problem": true,
+"quote": "One day its allowing, I add to cart and then next day its undeliverable"
+},
+{
+"id": 1319,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1320,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1321,
+"topics": [
+7
+],
+"problem": true,
+"quote": "True they've stopped giving discounts, it's been a long time since I purchased anything"
+},
+{
+"id": 1322,
+"topics": [
+7
+],
+"problem": true,
+"quote": "platform fee of 23/- even if I sometimes see a nail paint or lip colour i just don't buy it"
+},
+{
+"id": 1327,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1339,
+"topics": [
+12
+],
+"problem": false,
+"quote": ""
+},
+{
+"id": 1346,
+"topics": [
+5
+],
+"problem": true,
+"quote": "A site that has no return policy on bras and panties"
+},
+{
+"id": 1359,
+"topics": [
+10
+],
+"problem": true,
+"quote": "Myntra suspended my account after 10 returns were picked up ~7,000 refund stuck"
+},
+{
+"id": 1360,
+"topics": [
+7
+],
+"problem": false,
+"quote": ""
+}
+]
+}

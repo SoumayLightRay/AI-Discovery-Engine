@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Myntra Wishlist — Myntra Verified Confidence Layer MVP</title>
+    <title>Demo: proof next to the saved item, by Soumay Chugh</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
-    <meta name="description" content="Myntra Verified Confidence Layer MVP — a 3-layer trust system bringing platform-verified evidence onto the wishlist page to solve the Confidence Gap Paradox and increase purchase conversion.">
+    <meta name="description" content="A demo wishlist that shows buyers' photos, size advice and return rules next to each saved item. Made-up data. Not connected with Myntra.">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -529,9 +529,14 @@
             .modal-image, .modal-details { width: 100%; }
             .modal-image { height: 300px; }
         }
+            .demo-note { background: #1a1f3b; color: #fff; padding: 9px 16px; font-size: 14px; line-height: 1.4; text-align: center; }
+        .demo-note a { color: #fff; text-decoration: underline; }
+        @media (min-width: 769px) { .confidence-banner { width: calc(100% - 64px); max-width: 1216px; } }
+        @media (max-width: 600px) { .card-actions { flex-direction: column; } .card-actions .btn-cart { width: 100%; } }
     </style>
 </head>
 <body>
+<div class="demo-note"><b>This is a demo.</b> The products, photos and numbers are made up, and it isn't connected with Myntra. <a href="/">Read the research</a></div>
 
     <!-- Header -->
     <header class="header">
@@ -601,7 +606,7 @@
     <div class="confidence-banner" id="confidence-banner">
         <span class="icon">🛡️</span>
         <div>
-            <strong>Myntra Verified Confidence Layer</strong> — 3 layers of trust: verified buyer photos, Myntra Verified quality badges, and brand-level size intelligence — so you can decide without checking Amazon or AJIO.
+            <strong>What you need to decide, next to the item you saved.</strong> Buyers' photos, advice on the size, and whether you can return it. Open “View confidence details” on any item.
         </div>
         <span class="banner-dismiss" onclick="document.getElementById('confidence-banner').style.display='none'">✕</span>
     </div>
@@ -611,12 +616,11 @@
 
     <!-- Footer -->
     <div class="mvp-footer">
-        <div class="footer-title">Myntra Verified Confidence Layer — MVP Demo</div>
-        <div class="footer-sub">3 layers of trust × 8 components — solving the Confidence Gap Paradox to increase 30-day wishlist-to-purchase conversion</div>
+        <div class="footer-title">Demo by Soumay Chugh</div>
+        <div class="footer-sub">The products, photos, ratings and buyer counts are made up. Not connected with Myntra.</div>
         <div class="footer-links">
-            <a href="/">← AI Discovery Dashboard</a>
-            <a href="/discovery_research_report.html">Full Research Report</a>
-            <a href="https://github.com/SoumayLightRay/AI-Discovery-Engine" target="_blank">GitHub</a>
+            <a href="/">Read the research behind it</a>
+            <a href="https://github.com/SoumayLightRay/AI-Discovery-Engine" target="_blank" rel="noopener">GitHub</a>
         </div>
     </div>
 

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NL Myntra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        :root{--bg:#0c0c12;--sf:#181822;--cd:#1e1e2c;--pk:#ff3f6c;--pk2:#ff6b8a;--bl:#5b8fd9;--bl2:#7baaf0;--tl:#2ec4b6;--am:#f0a500;--tx:#eeeef4;--tx2:#b0b0c4;--tm:#707088;--bd:#2a2a3c}
+        body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--tx);font-size:22px}
+        /* ALL text ≥ 22px. Tables ≥ 22px. Nothing below 22px. */
+        .s{width:1920px;height:1080px;padding:52px 72px;position:relative;overflow:hidden;page-break-after:always;background:var(--bg)}
+        .s::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#ff3f6c,#5b8fd9)}
+        .sn{position:absolute;bottom:26px;right:60px;font-size:22px;color:var(--tm)}
+        .sf{position:absolute;bottom:26px;left:72px;font-size:22px;color:var(--tm)}
+        h1{font-size:38px;font-weight:800;line-height:1.15;margin-bottom:20px;background:linear-gradient(90deg,#ff3f6c,#5b8fd9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        h2{font-size:24px;font-weight:700;color:var(--pk);margin-bottom:8px;letter-spacing:.5px}
+        p{font-size:22px;line-height:1.4;color:var(--tx2)}
+        .c{background:var(--sf);border-radius:10px;padding:14px 18px;border:1px solid var(--bd)}
+        .ca{border-left:3px solid var(--pk)}
+        .cb2{border-left:3px solid var(--bl)}
+        .ct{border-left:3px solid var(--tl)}
+        table{width:100%;border-collapse:collapse;margin:6px 0}
+        th{background:var(--sf);color:var(--pk2);font-weight:700;text-align:left;padding:8px 12px;font-size:22px;border-bottom:2px solid var(--bd)}
+        td{padding:7px 12px;border-bottom:1px solid var(--bd);color:var(--tx2);font-size:22px;vertical-align:top}
+        .tg{display:inline-block;padding:3px 12px;border-radius:20px;font-size:22px;font-weight:600}
+        .tp{background:rgba(255,63,108,.15);color:var(--pk)}
+        .tbl{background:rgba(91,143,217,.15);color:var(--bl2)}
+        .ttl{background:rgba(46,196,182,.15);color:var(--tl)}
+        .tam{background:rgba(240,165,0,.15);color:var(--am)}
+        .ft{font-family:'Inter',monospace;font-size:22px;color:var(--tx2);background:var(--sf);border-radius:10px;padding:14px 18px;border:1px solid var(--bd);line-height:1.45;white-space:pre}
+        .lp{display:inline-flex;align-items:center;gap:6px;padding:6px 16px;background:var(--sf);border:1px solid var(--bd);border-radius:20px;font-size:22px;color:var(--bl2);text-decoration:none}
+        .tc{display:flex;gap:28px}.cl{flex:1}.cr{flex:1}
+        .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+        .bd{font-weight:700}.pk{color:var(--pk)}.bl{color:var(--bl2)}.tl{color:var(--tl)}.am{color:var(--am)}
+        .mt6{margin-top:6px}.mt10{margin-top:10px}.mt14{margin-top:14px}
+        .sb{font-size:48px;font-weight:900;color:var(--pk);line-height:1}
+        .sl{font-size:22px;color:var(--tx2);margin-top:2px}
+        .sx{text-align:center;padding:14px 20px;background:var(--sf);border-radius:10px;border:1px solid var(--bd)}
+        .cb-box{background:rgba(255,63,108,.08);border:1px solid rgba(255,63,108,.2);border-radius:8px;padding:10px 16px;font-size:22px;color:var(--pk2)}
+        .lh{font-size:22px;font-weight:700;padding:4px 12px;border-radius:6px;display:inline-block;margin-bottom:6px}
+        .l1{background:rgba(46,196,182,.12);color:var(--tl)}
+        .l2{background:rgba(91,143,217,.12);color:var(--bl2)}
+        .l3{background:rgba(255,63,108,.12);color:var(--pk)}
+        @media print{.s{page-break-after:always}}
+    </style>
+</head>
+<body>
+<p style="margin:0;padding:10px 16px;background:#1a1f3b;color:#fff;font:15px/1.4 system-ui,sans-serif">Kept from September 2026. Some of the numbers here are wrong: see README.md in this folder.</p>
+
+<!-- SLIDE 1 -->
+<div class="s">
+<div style="display:flex;height:100%;align-items:center">
+<div style="flex:1.2">
+    <p style="font-size:22px;color:var(--pk);font-weight:700;letter-spacing:2px;margin-bottom:12px">NL MYNTRA · GRADUATION PROJECT</p>
+    <h1 style="font-size:44px">Myntra's Biggest Untapped Growth Lever —<br>The Wishlist That Never Converts</h1>
+    <div class="c ca" style="margin:14px 0">
+        <p style="font-size:24px;color:var(--tx)"><strong>The User Problem:</strong> Wishlist users who still want their saved items <span class="pk bd">cannot confidently decide whether to buy</span> because the product page lacks real-world evidence — forcing them off-platform, where <span class="pk bd">42% buy from competitors.</span></p>
+    </div>
+    <div class="c" style="margin:10px 0">
+        <p style="font-size:22px"><strong style="color:var(--tx)">Business Metric:</strong> Increase % of users who purchase ≥1 wishlisted item within 30 days.</p>
+    </div>
+    <div class="cb-box">⚠️ <strong>Constraint:</strong> No monetary incentives.</div>
+    <div style="display:flex;gap:12px;margin-top:14px">
+        <a class="lp" href="https://ai-discovery-engine-rose.vercel.app/">🌐 AI Engine</a>
+        <a class="lp" href="https://ai-discovery-engine-rose.vercel.app/wishlist_mvp.html">📱 MVP</a>
+        <a class="lp" href="https://ai-discovery-engine-rose.vercel.app/discovery_research_report.html">📄 Report</a>
+        <a class="lp" href="https://github.com/SoumayLightRay/AI-Discovery-Engine">💻 GitHub</a>
+    </div>
+</div>
+<div style="flex:.7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px">
+    <div class="sx" style="width:300px"><div class="sb">30.1%</div><div class="sl">of all friction at Stage 2</div></div>
+    <div class="sx" style="width:300px"><div class="sb">89%</div><div class="sl">leave app to research</div></div>
+    <div class="sx" style="width:300px"><div class="sb">11/12</div><div class="sl">pay MORE for confidence</div></div>
+</div>
+</div>
+<div class="sn">01 / 10</div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="s">
+<h1>The Journey Breaks at Stage 2 — Users Can't Build Confidence</h1>
+<div class="tc">
+<div class="cl">
+    <h2>KPI Tree</h2>
+    <div class="ft" style="font-size:22px;line-height:1.35">NORTH STAR: 30-Day WL → Purchase %
+│
+├─ [STAGE 1] Intent Quality
+│   Genuine 4.2% · Price-wait 10.5%
+│
+├─ [STAGE 2] Confidence ← <span class="pk bd">30.1%</span>
+│   Quality 14.1% · Reviews 6.1%
+│   Fit 4.5% · Styling 3.5%
+│
+├─ [STAGE 3] Commitment ← 27.1%
+│   Price 10.5% <span class="am">(constrained)</span>
+│   Returns 9.9% (93.5% neg)
+│
+└─ [STAGE 4] Drop-off ← 3.2%</div>
+    <p class="mt10" style="color:var(--tm)"><strong>Intent:</strong> 56% still want · 33% evaluating · 8% abandoned</p>
+</div>
+<div class="cr">
+    <h2>What Needs to Change</h2>
+    <table>
+        <tr><th>User Behaviour</th><th>Product Lever</th></tr>
+        <tr><td>Leave app for reviews</td><td>Bring reviews to wishlist</td></tr>
+        <tr><td>Don't trust model photos</td><td>Surface buyer photos</td></tr>
+        <tr><td>Can't determine fit</td><td>Brand size intelligence</td></tr>
+        <tr><td>Compare on Amazon</td><td>Be most trusted source</td></tr>
+        <tr><td>Fear returns</td><td>Return clarity upfront</td></tr>
+        <tr><td>Abandon zero-review</td><td>Alternative trust signals</td></tr>
+    </table>
+    <div class="c ct mt10">
+        <p><strong>Conclusion:</strong> Stage 2 = highest friction (30.1%), fully solvable without monetary incentives. Quality + Reviews + Fit = 24.7% of all friction.</p>
+    </div>
+</div>
+</div>
+<div class="sn">02 / 10</div>
+<div class="sf">Part 2: Business Metric Decomposition</div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="s">
+<h1>AI Engine Analysed 1,367 Reviews → 12 Friction Hypotheses, Not Conclusions</h1>
+<div class="tc">
+<div class="cl">
+    <h2>Pipeline</h2>
+    <div style="display:flex;gap:8px;margin:8px 0">
+        <div class="c" style="flex:1;text-align:center"><p class="bd">📥 INGEST</p><p style="color:var(--tm)">Apify · 4 channels · 1,367</p></div>
+        <div class="c" style="flex:1;text-align:center"><p class="bd">🧠 ANALYSE</p><p style="color:var(--tm)">Groq LLaMA 3.3 70B</p></div>
+        <div class="c" style="flex:1;text-align:center"><p class="bd">🔍 RETRIEVE</p><p style="color:var(--tm)">BM25 · 313 vectors</p></div>
+        <div class="c" style="flex:1;text-align:center"><p class="bd">📊 DELIVER</p><p style="color:var(--tm)">Vercel + RAG</p></div>
+    </div>
+    <h2 class="mt10">Data Sources</h2>
+    <table>
+        <tr><th>Channel</th><th>N</th><th>Signal</th></tr>
+        <tr><td>Google Play</td><td>78</td><td>Returns, quality</td></tr>
+        <tr><td>App Store</td><td>77</td><td>Wrong products</td></tr>
+        <tr><td>YouTube</td><td>79</td><td>Aspirational</td></tr>
+        <tr><td>Reddit</td><td>79</td><td>Price, fit, reviews</td></tr>
+        <tr><td class="bd pk">Total Analysed</td><td class="bd pk">313</td><td class="bd">70 friction (22.4%)</td></tr>
+    </table>
+</div>
+<div class="cr">
+    <h2>Key Insight: Severity ≠ Frequency</h2>
+    <table>
+        <tr><th>Theme</th><th>Vol.</th><th>Neg.</th><th>Insight</th></tr>
+        <tr><td class="bd">Quality</td><td>14.1%</td><td>6.8%</td><td class="am">Diffuse doubt</td></tr>
+        <tr><td class="bd">Price</td><td>10.5%</td><td>36.4%</td><td>1/3 is complaint</td></tr>
+        <tr><td class="bd">Returns</td><td>9.9%</td><td class="pk bd">93.5%</td><td class="pk">Toxic per-mention</td></tr>
+        <tr><td class="bd">Reviews</td><td>6.1%</td><td class="bl bd">0.0%</td><td class="bl">Invisible friction</td></tr>
+        <tr><td class="bd">Fit/Size</td><td>4.5%</td><td>42.9%</td><td>Reddit-only</td></tr>
+    </table>
+    <div class="c ca mt10">
+        <p>⚠️ These are <strong>hypotheses requiring human validation.</strong> The engine assists — it does not replace PM thinking.</p>
+    </div>
+    <a class="lp mt10" href="https://ai-discovery-engine-rose.vercel.app/">🌐 Try it live →</a>
+</div>
+</div>
+<div class="sn">03 / 10</div>
+<div class="sf">Part 2: AI Discovery Engine</div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="s">
+<h1>Price Is #1 Barrier — But 11/12 Users Pay MORE for Confidence</h1>
+<div class="tc">
+<div class="cl">
+    <h2>Survey (N=36 Wishlist Users)</h2>
+    <table>
+        <tr><th>Mechanism</th><th>%</th><th>Implication</th></tr>
+        <tr><td class="bd">Price</td><td class="bd">44%</td><td class="am">Constraint, not solution</td></tr>
+        <tr><td class="bd">Comparison</td><td class="bd">36%</td><td class="pk">AI gap: 2.9% vs 36%</td></tr>
+        <tr><td class="bd">Confidence</td><td class="bd">28%</td><td class="tl bd">Strongest solvable</td></tr>
+        <tr><td class="bd">Leave app</td><td class="bd">89%</td><td>Off-platform leakage</td></tr>
+    </table>
+    <div class="c ca mt10">
+        <p><strong>Honest:</strong> Price IS biggest. Under no-incentives, <strong class="pk">confidence = largest solvable.</strong></p>
+    </div>
+    <h2 class="mt14">What Makes Them Buy</h2>
+    <table>
+        <tr><td>Real buyer photos</td><td class="tl bd">11/12</td></tr>
+        <tr><td>Product matches listing</td><td class="tl bd">11/12</td></tr>
+        <tr><td>Reviews with fit detail</td><td class="tl bd">9/12</td></tr>
+        <tr><td>Clear return policy</td><td>7/12</td></tr>
+    </table>
+</div>
+<div class="cr">
+    <h2>12 Interviews: Confidence > Price</h2>
+    <table>
+        <tr><th>User</th><th>Evidence</th></tr>
+        <tr><td>Person 1</td><td>Bought expensive shorts with reviews</td></tr>
+        <tr><td>Person 4</td><td>Same top from Amazon — higher price, better reviews</td></tr>
+        <tr><td>Person 7</td><td>Paid 20-30% more for reviews+photos</td></tr>
+        <tr><td>Person 5</td><td>Pays more for Snitch over Amazon</td></tr>
+        <tr><td>Person 10</td><td>₹2000 dress — chose better-reviewed</td></tr>
+        <tr><td style="color:var(--am)">Person 3 ⚠️</td><td style="color:var(--am)">Counter: never paid more for reviews</td></tr>
+    </table>
+    <div class="c ct mt10">
+        <p style="font-size:24px"><strong>🎯 The Confidence Gap Paradox:</strong> Price is the excuse; <strong>confidence is the lever.</strong> Solving it needs NO monetary incentives.</p>
+    </div>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+        <span class="tg tp">11/12 pay more for trust</span>
+        <span class="tg tbl">9/12 need reviews</span>
+        <span class="tg ttl">11/12 compare cross-platform</span>
+    </div>
+</div>
+</div>
+<div class="sn">04 / 10</div>
+<div class="sf">Part 3: Primary Research</div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="s">
+<h1>56% of Intent Is Unresolved — 89% Leave to Resolve It</h1>
+<div class="tc">
+<div class="cl">
+    <h2>Segments + Sizing</h2>
+    <table>
+        <tr><th>Segment</th><th>Size</th><th>P(∆)</th><th>Target</th></tr>
+        <tr style="background:rgba(255,63,108,.05)"><td class="bd pk">Confidence-arbitrage</td><td>28-69%</td><td class="tl bd">HIGH</td><td><span class="tg tp">PRIMARY</span></td></tr>
+        <tr><td>Price-blocked</td><td>44%</td><td>Low</td><td class="am">Constrained</td></tr>
+        <tr><td>Comparison-stalled</td><td>36%</td><td>Med</td><td>Partial</td></tr>
+    </table>
+    <div class="c ca mt6">
+        <p><strong>Why this segment?</strong> Size: 28% conservative. P(Change): HIGH — they already pay more on other platforms. We redirect existing behaviour.</p>
+    </div>
+    <h2 class="mt14">Root Cause — 5 Whys</h2>
+    <p>1. Hesitate to move wishlist → cart <span style="color:var(--tm)">(uncertainty)</span></p>
+    <p>2. Product page lacks real evidence <span style="color:var(--tm)">(Person 4: "model pics से अलग")</span></p>
+    <p>3. Photos edited, sizes wrong, zero reviews <span style="color:var(--tm)">(9/12 need reviews)</span></p>
+    <p>4. Returns stressful — 93.5% negativity <span style="color:var(--tm)">(Person 11: "hassle")</span></p>
+    <p>5. Leave → compare on Amazon → <span class="pk bd">buy from competitor</span></p>
+</div>
+<div class="cr">
+    <h2>Where 89% Go</h2>
+    <table>
+        <tr><th>Resolving</th><th>Where</th><th>N</th></tr>
+        <tr><td>"Is this good?"</td><td>Reviews elsewhere</td><td>15</td></tr>
+        <tr><td>"Something better?"</td><td>Similar products</td><td>13</td></tr>
+        <tr><td>"Worth the price?"</td><td>Price comparison</td><td>13</td></tr>
+        <tr><td>"Will it look good?"</td><td>Instagram</td><td>13</td></tr>
+        <tr><td>"Can I return it?"</td><td>Return policy</td><td>8</td></tr>
+    </table>
+    <div style="display:flex;gap:12px;margin:12px 0">
+        <div class="sx" style="flex:1"><div class="sb" style="font-size:40px">42%</div><div class="sl">bought elsewhere</div></div>
+        <div class="sx" style="flex:1"><div class="sb" style="font-size:40px">35%</div><div class="sl">high-intent leaked</div></div>
+    </div>
+    <div class="c ct">
+        <p><strong>Root Cause:</strong> Myntra captures intent but loses the decision journey. Users compare <strong>confidence levels</strong> — 11/12 pay MORE for trust. Information asymmetry → competitor leakage.</p>
+    </div>
+</div>
+</div>
+<div class="sn">05 / 10</div>
+<div class="sf">Part 4: Problem Definition + Segments</div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="s">
+<h1>6 Mechanisms Evaluated — "Myntra Verified Confidence Layer" Wins</h1>
+<div class="tc">
+<div class="cl">
+    <h2>RICE Prioritisation</h2>
+    <table>
+        <tr><th>Mechanism</th><th>RICE</th><th>Verdict</th></tr>
+        <tr style="background:rgba(255,63,108,.05)"><td class="bd pk">Confidence Layer</td><td class="bd pk">90</td><td><span class="tg tp">✅ WINNER</span></td></tr>
+        <tr><td>Moodboard</td><td>25</td><td>❌ MyFashionGPT exists</td></tr>
+        <tr><td>Virtual Try-On</td><td>20</td><td>❌ Amazon has AR</td></tr>
+        <tr><td>Price Alert</td><td>15</td><td>❌ Violates constraint</td></tr>
+        <tr><td>Reminders</td><td>10</td><td>❌ No differentiation</td></tr>
+        <tr><td>Influencer</td><td>18</td><td>❌ Studio exists</td></tr>
+    </table>
+    <h2 class="mt10">Competitive Landscape</h2>
+    <p>Amazon: AR Try-On · AJIO: Style Quiz · Flipkart Assured: delivery, <strong>not quality</strong> · Meesho: generic ratings</p>
+    <p class="mt6"><strong>None</strong> physically verify product quality/fit for buyers.</p>
+</div>
+<div class="cr">
+    <h2>3-Level Creativity Test</h2>
+    <div class="c ct" style="margin:6px 0">
+        <p><span class="tg ttl">Level 1 — Problem Fit ✅</span></p>
+        <p class="mt6">8 components address every validated friction mechanism from interviews.</p>
+    </div>
+    <div class="c cb2" style="margin:6px 0">
+        <p><span class="tg tbl">Level 2 — Differentiation ✅</span></p>
+        <p class="mt6"><strong>Myntra Verified Badge</strong> — no platform physically verifies quality/fit. Amazon's Choice = delivery. Flipkart Assured = authenticity.</p>
+    </div>
+    <div class="c ca" style="margin:6px 0">
+        <p><span class="tg tp">Level 3 — Defensibility ✅</span></p>
+        <p class="mt6"><strong>3 moats:</strong> Post-Purchase Flywheel (Brand Trust Index) · Myntra Verified (physical ops) · Cross-Seller Graph (proprietary)</p>
+    </div>
+    <div class="c" style="background:rgba(91,143,217,.06);border:1px solid rgba(91,143,217,.2);margin-top:8px">
+        <p>💡 <strong>Person 9:</strong> <em>"Quality check को pass कर रहे हैं, उसको label लगा दे"</em> — described Myntra Verified unprompted.</p>
+    </div>
+</div>
+</div>
+<div class="sn">06 / 10</div>
+<div class="sf">Part 5: Solution Rationale</div>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="s">
+<h1>Confidence Layer — 3 Layers × 8 Components, Smarter With Every Purchase</h1>
+<div class="g3">
+<div>
+    <div class="lh l1">Layer 1 — User-Generated</div>
+    <div class="c ct" style="margin:6px 0"><p><strong>📸 Buyer Photos</strong></p><p style="color:var(--tm)">Real photos on wishlist card. 11/12 prefer.</p></div>
+    <div class="c ct" style="margin:6px 0"><p><strong>⭐ Top Reviews</strong></p><p style="color:var(--tm)">Helpful reviews on wishlist. 9/12 require.</p></div>
+    <div class="c ct" style="margin:6px 0"><p><strong>🔄 Return Badge</strong></p><p style="color:var(--tm)">"Easy Return" or "Non-returnable" — prominent.</p></div>
+</div>
+<div>
+    <div class="lh l2">Layer 2 — Platform-Verified</div>
+    <div class="c cb2" style="margin:6px 0"><p><strong>🏅 Myntra Verified</strong></p><p style="color:var(--tm)">Quality, fit independently verified. No competitor does this.</p></div>
+    <div class="c cb2" style="margin:6px 0"><p><strong>🔗 Cross-Seller Bridge</strong></p><p style="color:var(--tm)">Zero-review → seller's other reviews. 3/6 validated.</p></div>
+    <div class="c cb2" style="margin:6px 0"><p><strong>🔀 Smart Compare</strong></p><p style="color:var(--tm)">Side-by-side wishlisted items with all signals.</p></div>
+</div>
+<div>
+    <div class="lh l3">Layer 3 — Data Moat</div>
+    <div class="c ca" style="margin:6px 0"><p><strong>📏 Size Intelligence</strong></p><p style="color:var(--tm)">"Roadster runs 1 size small" — from Myntra buyers.</p></div>
+    <div class="c ca" style="margin:6px 0"><p><strong>🔁 Post-Purchase Flywheel</strong></p><p style="color:var(--tm)">After delivery: "Match? Size? Quality?" → Brand Trust Index.</p></div>
+    <div class="c" style="margin:6px 0;background:rgba(255,63,108,.05);border:1px solid rgba(255,63,108,.15)"><p class="pk bd">Creates: Photo Accuracy · Size Intel · Seller Trust</p></div>
+</div>
+</div>
+<div style="display:flex;gap:14px;margin-top:14px">
+    <div class="c" style="flex:1"><p class="bd tl">HAS Reviews →</p><p style="color:var(--tm)">Photos + Reviews + Size Intel → "Runs true to size. Buying."</p></div>
+    <div class="c" style="flex:1"><p class="bd bl">ZERO Reviews →</p><p style="color:var(--tm)">Verified + Bridge + Trust Score → "Verified AND 4.3★. Buying."</p></div>
+    <div class="c" style="flex:1"><p class="bd pk">COMPARING →</p><p style="color:var(--tm)">Smart Compare → "Item A: 94% match. Going with A."</p></div>
+</div>
+<div style="position:absolute;bottom:48px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center">
+    <p style="color:var(--tm)"><strong>MVP:</strong> Can platform-verified signals change "leave to compare" → "buy here"?</p>
+    <a class="lp" href="https://ai-discovery-engine-rose.vercel.app/wishlist_mvp.html">📱 Live MVP →</a>
+</div>
+<div class="sn">07 / 10</div>
+<div class="sf">Part 5: MVP</div>
+</div>
+
+<!-- SLIDE 8 -->
+<div class="s">
+<h1>What Users Told Us — Every Signal Maps to a Component</h1>
+<div class="tc">
+<div class="cl">
+    <h2>Why They Save to Wishlist</h2>
+    <p>"Wasn't sure about quality" — <strong>Person 1</strong></p>
+    <p>"Waiting for price drop" — <strong>Person 2, Person 3</strong></p>
+    <p>"Comparing similar items" — <strong>Person 4, Person 7</strong></p>
+    <p>"Save everything, decide later" — <strong>Person 10</strong></p>
+    <h2 class="mt14">Info They Still Need → Component</h2>
+    <table>
+        <tr><th>Need</th><th>Tally</th><th>→ Solves</th></tr>
+        <tr><td>Real photos</td><td class="tl bd">11/12</td><td class="pk">Buyer Photos</td></tr>
+        <tr><td>Brand size/fit</td><td class="tl bd">9/12</td><td class="pk">Size Intelligence</td></tr>
+        <tr><td>Honest opinions</td><td class="tl bd">9/12</td><td class="pk">Top Reviews</td></tr>
+        <tr><td>Return clarity</td><td>7/12</td><td class="pk">Return Badge</td></tr>
+        <tr><td>Product genuine</td><td>Person 7</td><td class="pk">Myntra Verified</td></tr>
+    </table>
+</div>
+<div class="cr">
+    <h2>Workarounds (& Why They Fail)</h2>
+    <table>
+        <tr><th>Workaround</th><th>Failure</th></tr>
+        <tr><td>Check Amazon/AJIO</td><td class="pk bd">42% buy from competitor</td></tr>
+        <tr><td>YouTube videos</td><td>Time-consuming</td></tr>
+        <tr><td>Brand trust proxy</td><td>Fails for unbranded</td></tr>
+        <tr><td>Order & return</td><td>93.5% negativity</td></tr>
+    </table>
+    <h2 class="mt14">6 Emergent Insights</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <span class="tg tp">Confidence Arbitrage</span>
+        <span class="tg tbl">Returns ≠ Confidence</span>
+        <span class="tg ttl">Brand Substitutes Reviews</span>
+        <span class="tg tam">Styling = Distinct</span>
+        <span class="tg tbl">Bridge: 3/6 validated</span>
+        <span class="tg tp">Model Pics Untrusted</span>
+    </div>
+    <h2 class="mt14">Thinking Evolution</h2>
+    <p>Metric → KPI Tree → AI (hypotheses) → Survey (Price #1, but...) → 12 Interviews (Paradox) → <strong class="pk">Information asymmetry = root cause</strong></p>
+</div>
+</div>
+<div class="sn">08 / 10</div>
+<div class="sf">Part 3: User Research Validation</div>
+</div>
+
+<!-- SLIDE 9 -->
+<div class="s">
+<h1>North Star: 30-Day WL→Purchase. If Guardrails Break, Kill It.</h1>
+<div class="tc">
+<div class="cl">
+    <h2>Metric Chain</h2>
+    <div class="ft" style="font-size:22px;line-height:1.3">NORTH STAR
+  30-day WL → Purchase %
+    ↓
+SOLUTION METRIC
+  CL view → cart %
+    ↓
+LEADING
+  • CL view rate (≥15%)
+  • Buyer photo CTR
+  • Verified influence
+  • Bridge engagement
+  • Compare usage
+  • Flywheel rate (≥20%)
+  • Time WL→cart ↓
+  • Exit rate ↓
+    ↓
+GUARDRAILS (kill if violated)
+  • Purchase conversion
+  • AOV · WL add rate · Returns</div>
+</div>
+<div class="cr">
+    <h2>Metric Definitions</h2>
+    <table>
+        <tr><th>Metric</th><th>Definition</th><th>Rationale</th></tr>
+        <tr><td class="bd">CL View</td><td>% WL visits w/ CL</td><td>Adoption gate</td></tr>
+        <tr><td class="bd">Photo CTR</td><td>% views → click</td><td>#1 signal</td></tr>
+        <tr><td class="bd">Verified lift</td><td>Conv verified vs not</td><td>Layer 2 test</td></tr>
+        <tr><td class="bd">Flywheel</td><td>% completing survey</td><td>Moat viable?</td></tr>
+        <tr><td class="bd">Exit rate</td><td>% leaving in 5 min</td><td>Root fix?</td></tr>
+    </table>
+    <h2 class="mt14">Impact Sizing</h2>
+    <div class="c ca">
+        <p><strong>Segment:</strong> ~28% of WL users</p>
+        <p><strong>Leakage:</strong> 42% (measured)</p>
+        <p><strong>Recapture:</strong> 15-25% of leaked</p>
+        <p class="bd pk mt6">28% × 42% × 20% = ~2.4% absolute lift</p>
+        <p style="color:var(--tm)">Excludes comparison spillover + compounding.</p>
+    </div>
+</div>
+</div>
+<div class="sn">09 / 10</div>
+<div class="sf">Part 6: Success Metrics + Impact</div>
+</div>
+
+<!-- SLIDE 10 -->
+<div class="s">
+<h1>How We Could Be Wrong — 60-Day Experiment to Find Out</h1>
+<div class="tc">
+<div class="cl">
+    <h2>Top Risks</h2>
+    <table>
+        <tr><th>Risk</th><th>Mitigation</th></tr>
+        <tr><td class="bd">Wrong root cause</td><td>A/B + kill Day 14. Person 3 counter acknowledged.</td></tr>
+        <tr><td class="bd pk">Verified cost</td><td>Start top-wishlisted zero-review only.</td></tr>
+        <tr><td class="bd pk">Flywheel adoption</td><td>10-sec survey, gamify. Target ≥20%.</td></tr>
+        <tr><td class="bd">Bridge rejection</td><td>Fallback only. Myntra Verified = primary.</td></tr>
+        <tr><td class="bd">Info kills intent</td><td>Monitor CL → cart removal.</td></tr>
+        <tr><td class="bd">Cannibalisation</td><td>Track total purchase volume.</td></tr>
+    </table>
+    <h2 class="mt14">60-Day Experiment</h2>
+    <div style="display:flex;gap:10px">
+        <div class="c" style="flex:1;text-align:center"><p class="bd">Shadow</p><p style="color:var(--tm)">Days 0-14 · 5%</p><p class="tl bd mt6">≥15% view</p></div>
+        <div style="display:flex;align-items:center"><span style="color:var(--pk);font-size:28px">→</span></div>
+        <div class="c" style="flex:1;text-align:center"><p class="bd">A/B Test</p><p style="color:var(--tm)">Days 15-30 · 50/50</p><p class="tl bd mt6">≥5% lift</p></div>
+        <div style="display:flex;align-items:center"><span style="color:var(--pk);font-size:28px">→</span></div>
+        <div class="c" style="flex:1;text-align:center"><p class="bd">Scale</p><p style="color:var(--tm)">Days 31-60 · 100%</p><p class="tl bd mt6">No violations</p></div>
+    </div>
+</div>
+<div class="cr">
+    <h2>Beyond MVP</h2>
+    <div class="c ct" style="margin:6px 0"><p class="bd">Phase 2:</p><p style="color:var(--tm)">Verified → top 1,000 products. Flywheel → all categories.</p></div>
+    <div class="c cb2" style="margin:6px 0"><p class="bd">Phase 3:</p><p style="color:var(--tm)">Personalise — learn which trust layer per user.</p></div>
+    <div class="c ca" style="margin:6px 0"><p class="bd">Long-term:</p><p style="color:var(--tm)">Brand Trust Index — compounding data moat.</p></div>
+    <h2 class="mt14">User × Business Value</h2>
+    <div style="display:flex;gap:10px">
+        <div class="c ct" style="flex:1"><p class="bd tl">👤 User</p><p style="color:var(--tm)">No cross-platform research · Better decisions · Less return hassle</p></div>
+        <div class="c ca" style="flex:1"><p class="bd pk">📈 Business</p><p style="color:var(--tm)">Recapture 42% leakage · Revenue from existing · Data moat</p></div>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:12px;justify-content:center">
+        <a class="lp" href="https://ai-discovery-engine-rose.vercel.app/">🌐 AI Engine</a>
+        <a class="lp" href="https://ai-discovery-engine-rose.vercel.app/wishlist_mvp.html">📱 MVP</a>
+        <a class="lp" href="https://github.com/SoumayLightRay/AI-Discovery-Engine">💻 Source</a>
+    </div>
+</div>
+</div>
+<div class="sn">10 / 10</div>
+<div class="sf">Part 7: Risks + Roadmap</div>
+</div>
+
+</body>
+</html>

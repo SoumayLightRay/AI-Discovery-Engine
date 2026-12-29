@@ -29,3 +29,6 @@ Thumbs.db
 # Agent/Tool artifacts
 .agents/
 .gemini/
+
+# Raw downloads: Reddit posts arrive with usernames
+data/raw_reviews.json

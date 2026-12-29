@@ -1,9 +1,6 @@
 name: Tag reviews
-on:
-  workflow_dispatch:
-  push:
-    branches: [review-engine-cleanup]
-    paths: ['src/phase_02/fit_question.py']
+# Run by hand from the Actions tab after data/reviews.json changes. Uses the GROQ_API_KEY secret.
+on: workflow_dispatch
 permissions:
   contents: write
 jobs:
@@ -12,25 +9,15 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install groq==1.7.0
-      - name: Topics
-        if: github.event_name == 'workflow_dispatch'
-        env:
+      - env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python src/phase_02/tag_reviews.py
-      - name: Fit or size
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python src/phase_02/fit_question.py
-      - name: Save the result to this branch
-        run: |
+        run: python src/phase_02/tag_reviews.py && python src/phase_02/summarise.py
+      - run: |
           git config user.name "github-actions"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/tags.json data/fit_answers.json
-          git diff --cached --quiet || git commit -m "Tag the cleaned reviews"
-          git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q
+          git add data/tags.json src/phase_03/web/data
+          git diff --cached --quiet || (git commit -m "Tag the reviews again" && git push)

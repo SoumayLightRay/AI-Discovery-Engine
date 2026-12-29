@@ -1,6 +1,5 @@
-# Weekly ingestion + analysis pipeline (GitHub Actions). Includes the runtime set.
--r requirements.txt
+# Only needed to download new reviews (src/phase_01/ingestion.py).
 requests
 google-play-scraper
-youtube-comment-downloader
 apify-client
+python-dotenv

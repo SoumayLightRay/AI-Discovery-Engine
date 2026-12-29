@@ -1,13 +1,21 @@
 """
-Decides which collected records are really feedback about shopping on Myntra.
+Step 2. Keeps only the records that are really about shopping on Myntra.
 
-Why it exists: the first run (Sept 2026) kept everything it scraped. That let in
-190 comments from three unrelated YouTube videos, Reddit bot messages, resale ads
-and promo posts, and it counted a Reddit thread title once per reply. The rules
-below are plain on purpose, so anyone can read why a record was dropped.
+    python src/phase_01/relevance.py
+
+Reads data/raw_reviews.json. Writes data/reviews.json, and data/removed.csv with the reason each record was dropped.
+
+Why it exists: the first run (September 2026) kept everything it downloaded. That let in 190 comments from three
+unrelated YouTube videos, Reddit bot messages, resale adverts and promo posts, and it counted a Reddit thread's
+title once for every reply. The rules below are plain on purpose, so anyone can see why a record was dropped.
 """
+import csv
 import html
+import json
+import os
 import re
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 STORE_SOURCES = {"Google Play", "App Store"}
 
@@ -25,7 +33,7 @@ def tidy(text):
 
 def _common_prefix(a, b):
     n = 0
-    for x, y in zip(a, b):
+    for x, y in zip(a, b, strict=False):
         if x != y:
             break
         n += 1
@@ -58,13 +66,13 @@ def clean_corpus(raw):
     removed: [{"id", "source", "reason"}]
     """
     texts = [tidy(r.get("text", "")) for r in raw]
-    posts = [t for r, t in zip(raw, texts) if r.get("source") == "Reddit" and not t.startswith("/u/")]
+    posts = [t for r, t in zip(raw, texts, strict=True) if r.get("source") == "Reddit" and not t.startswith("/u/")]
     kept, removed, seen = [], [], set()
 
     def drop(i, reason):
         removed.append({"id": i, "source": raw[i].get("source", "Unknown"), "reason": reason})
 
-    for i, (r, text) in enumerate(zip(raw, texts)):
+    for i, (r, text) in enumerate(zip(raw, texts, strict=True)):
         source = r.get("source", "Unknown")
         if source in STORE_SOURCES:
             body = text
@@ -95,3 +103,22 @@ def clean_corpus(raw):
         seen.add(key)
         kept.append({"id": i, "source": source, "date": r.get("date", ""), "text": body})
     return kept, removed
+
+
+def main():
+    data = os.path.join(REPO_ROOT, "data")
+    with open(os.path.join(data, "raw_reviews.json"), encoding="utf-8") as f:
+        raw = json.load(f)
+    kept, removed = clean_corpus(raw)
+    with open(os.path.join(data, "reviews.json"), "w", encoding="utf-8") as f:
+        json.dump(kept, f, ensure_ascii=False, indent=0)
+        f.write("\n")
+    with open(os.path.join(data, "removed.csv"), "w", encoding="utf-8", newline="") as f:
+        rows = csv.writer(f)
+        rows.writerow(["row_in_first_download", "source", "reason"])
+        rows.writerows([r["id"], r["source"], r["reason"]] for r in removed)
+    print(f"Kept {len(kept)} of {len(raw)}, removed {len(removed)}")
+
+
+if __name__ == "__main__":
+    main()

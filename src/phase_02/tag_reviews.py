@@ -1,5 +1,5 @@
 """
-Tags every on-topic review with the topics in codebook.py, using an open-weight model on Groq.
+Step 3. Tags every review with the topics in codebook.py, using an open-weight model on Groq.
 
     GROQ_API_KEY=... python src/phase_02/tag_reviews.py
 
